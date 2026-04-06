@@ -103,7 +103,7 @@ cd your-repo-name
 
 ---
 
-## 🧪 Step 3: Create Virtual Environment (Recommended)
+## 🧪 Step 3: Create Virtual Environment
 
 ### Windows
 
@@ -121,7 +121,7 @@ source venv/bin/activate
 
 ---
 
-## 📦 Step 4: Install Dependencies
+## Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -129,7 +129,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🧾 Step 5: Create `.env` File
+## Step 5: Create `.env` File
 
 Inside the project root folder, create a file named:
 
@@ -145,7 +145,7 @@ GROQ_API_KEY=your_actual_groq_api_key_here
 
 ---
 
-## ▶️ Step 6: Run the Project
+## Step 6: Run the Project
 
 ```bash
 python -m streamlit run index.py
@@ -153,7 +153,7 @@ python -m streamlit run index.py
 
 ---
 
-## 🌐 Step 7: Open in Browser
+## Step 7: Open in Browser
 
 After running, Streamlit will show a local URL like:
 
@@ -165,7 +165,7 @@ Open it in your browser.
 
 ---
 
-## 🧭 How to Use the Project
+## How to Use the Project
 
 1. Upload a **Resume PDF**
 2. Paste a **Job Description** or provide a **Job URL**
@@ -182,7 +182,7 @@ Open it in your browser.
 
 ---
 
-## ⚠️ Known Limitations
+## Some Limitations:
 
 * ATS score is currently based on **keyword overlap**
 * Code evaluation is **AI-assisted**, not compiler-based
